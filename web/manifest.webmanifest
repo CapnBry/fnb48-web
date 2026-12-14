@@ -2,6 +2,7 @@
   "name": "FNB48 Meter",
   "short_name": "FNB48",
   "description": "Bluetooth readout for the FNIRSI FNB48 USB power meter",
+  "id": "/fnb48-web/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
